@@ -1,0 +1,4 @@
+image:
+  repository: registry.sg-vul-app.example/auth-service
+  tag: "1.8.0"
+replicaCount: 2
